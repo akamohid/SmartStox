@@ -1,0 +1,23 @@
+# SmartStox — PSX QuantAnalyst Backend
+# Python 3.10+
+
+# Web Framework
+flask==3.0.3
+flask-cors==4.0.1
+
+# HTTP & Data
+requests==2.32.3
+yfinance==0.2.40
+
+# Data Science
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.0
+joblib==1.4.2
+scipy==1.13.1
+
+# Environment
+python-dotenv==1.0.1
+
+# (Optional) Dev server
+gunicorn==22.0.0
